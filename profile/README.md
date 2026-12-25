@@ -23,3 +23,6 @@ Online calculators designed to help people solve everyday, educational and busin
 Follow this organization for product updates and documentation. For questions, suggestions or business enquiries, contact **info@sopidotech.com**.
 
 **Source code:** Our product source code is proprietary. This public profile provides product information and links, not access to our private repositories. Please do not post private information or credentials in public discussions.
+
+
+**Follow SopidoTech:** [Facebook](https://www.facebook.com/SopidoTechltd) · [Instagram](https://www.instagram.com/SopidoTechltd/) · [TikTok](https://www.tiktok.com/@SopidoTechltd) · [YouTube](https://www.youtube.com/@SopidoTechltd)
